@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Grid Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Tap a box to listen</h1>
+    </header>
+
+    <main class="grid-container">
+        <!-- Generamos los 10 cuadros, cada uno con una imagen oculta -->
+        <div class="tile" onclick="selectTile(1, this)" id="tile-1">
+            <span class="tile-number">1</span>
+            <img class="tile-cover" src="imagenes/imagen1.jpeg" alt="Portada 1">
+        </div>
+        <div class="tile" onclick="selectTile(2, this)" id="tile-2">
+            <span class="tile-number">2</span>
+            <img class="tile-cover" src="imagenes/imagen2.jpeg" alt="Portada 2">
+        </div>
+        <div class="tile" onclick="selectTile(3, this)" id="tile-3">
+            <span class="tile-number">3</span>
+            <img class="tile-cover" src="imagenes/imagen3.jpeg" alt="Portada 3">
+        </div>
+        <div class="tile" onclick="selectTile(4, this)" id="tile-4">
+            <span class="tile-number">4</span>
+            <img class="tile-cover" src="imagenes/imagen4.jpeg" alt="Portada 4">
+        </div>
+        <div class="tile" onclick="selectTile(5, this)" id="tile-5">
+            <span class="tile-number">5</span>
+            <img class="tile-cover" src="imagenes/imagen5.jpeg" alt="Portada 5">
+        </div>
+        <div class="tile" onclick="selectTile(6, this)" id="tile-6">
+            <span class="tile-number">6</span>
+            <img class="tile-cover" src="imagenes/imagen6.jpeg" alt="Portada 6">
+        </div>
+        <div class="tile" onclick="selectTile(7, this)" id="tile-7">
+            <span class="tile-number">7</span>
+            <img class="tile-cover" src="imagenes/imagen7.jpeg" alt="Portada 7">
+        </div>
+        <div class="tile" onclick="selectTile(8, this)" id="tile-8">
+            <span class="tile-number">8</span>
+            <img class="tile-cover" src="imagenes/imagen8.jpeg" alt="Portada 8">
+        </div>
+        <div class="tile" onclick="selectTile(9, this)" id="tile-9">
+            <span class="tile-number">9</span>
+            <img class="tile-cover" src="imagenes/imagen9.jpeg" alt="Portada 9">
+        </div>
+        <div class="tile" onclick="selectTile(10, this)" id="tile-10">
+            <span class="tile-number">10</span>
+            <img class="tile-cover" src="imagenes/imagen10.jpeg" alt="Portada 10">
+        </div>
+    </main>
+
+    <!-- Un solo reproductor de audio invisible -->
+    <audio id="global-player" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
